@@ -1,4 +1,7 @@
 # ⚡ NovaWorks Technologies - AI Project Manager (Meeting to Execution)
+
+![License: MIT](https://img.shields.io/badge/License-MIT-1f6feb?style=flat-square) ![Framework: Streamlit](https://img.shields.io/badge/Framework-Streamlit-ff4b4b?style=flat-square) ![Language: Python](https://img.shields.io/badge/Language-Python-3776ab?style=flat-square) ![Database: PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-336791?style=flat-square) ![AI: Gemini API](https://img.shields.io/badge/AI-Gemini%20API-4285f4?style=flat-square)
+
 > **The Infinity Hack '26 Challenge MVP (Node.js + Express + Prisma & React + Vite)**  
 > *Transform unstructured meeting transcripts into fully validated, assigned projects and tasks with strict Role-Based Access Control (RBAC).*
 
